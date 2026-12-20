@@ -1,7 +1,20 @@
-# Data Science Journey
+## Progress — Week 1 (Python Basics)
 
-A repository where I keep daily coding notes and project logs toward becoming a Junior Data Analyst / Data Scientist in 3 months.
 
-**Current:** Week 1, Day 1 — Python fundamentals, `f-string`, and Git/GitHub SSH setup.
+| Day | Topic | File | Status |
 
-**Goal:** SQL, Pandas, foundational ML, and 3 end-to-end portfolio projects.
+| :--- | :--- | :--- | :--- |
+
+| Day 1 | Variables, I/O & Formatting | `01_python_basics/week_01/day_01_variables_io.py` | Done |
+
+| Day 2 | Conditionals (`if / elif / else`) & Input Validation | `01_python_basics/week_01/day_02_conditionals.py` | Done |
+
+| Day 3 | Loops (`for` / `while`) | `01_python_basics/week_01/day_03_loops.py` | Planned |
+
+### Day 2 Notes
+
+- Handled `int` / `float` conversion with `try / except ValueError` and comma-to-dot decimal normalization.
+
+- Normalized `evet` / `hayır` / `hayir` / `h` / `e` inputs and guarded invalid entries before branching.
+
+- Applied rule ordering for `CLEAN`, `REVIEW`, and `FLAGGED` data-quality flags.
